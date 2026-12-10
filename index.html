@@ -13,9 +13,9 @@
         <nav>
             <!-- Opting to use <menu> rather than <ul> in the nav given it's more semantic, though MDN docs clarify that the two are treated no differently by browsers or the accessibility tree. -->
             <menu>
-                <li><a href="project1.html">Empty project page 1</a></li>
-                <li><a href="project2.html">Empty project page 2</a></li>
-                <li><a href="project3.html">Empty project page 3</a></li>
+                <li><a href="project1/index.html">Empty project page 1</a></li>
+                <li><a href="project2/index.html">Empty project page 2</a></li>
+                <li><a href="project3/index.html">Empty project page 3</a></li>
             </menu>
         </nav>
         <main>
@@ -23,18 +23,25 @@
             <p>Hi there. This website follows my progress as I re-learn and expand upon web dev technologies and more. I'm building it as I go along as an exercise in applying those concepts. I have lots of ideas and aspirations, but I'll focus on one thing at a time (here, anyway). Expect mistakes!</p>
             <p>The state of things now: I'm digging into <abbr title="HyperText Markup Language">HTML</abbr>.</p>
             <p>What's on the horizon: <abbr title="Cascading Style Sheets">CSS</abbr>!</p>
-            <article>
+            <article id="dec0926">
+                <h2><time datetime="2026-12-09">December 09, 2026</time></h2>
+                <p>Updated the file structure so that my placeholder project pages would be inside their own directories. Renamed the pages themselves to <code>index.html</code>. Updated the menu links (<em>and favicon!</em>) to reflect these changes.</p>
+                <p>Added <code>id</code> attributes to the <code>&lt;article&gt;</code> elements so I can link to specific entries when I reference them.</p>
+                <h3>More potential future features:</h3>
+                <p>I experienced firsthand that adding <code>id</code>s manually to HTML can be an error-prone process. I'm sure a solution exists already, but maybe it'd be a neat exercise to try to solve programatically behind the scenes.</p>
+            </article>
+            <article id="dec0726">
                 <h2><time datetime="2026-12-07">December 07, 2026</time></h2>
                 <p>Wrapped all the dates in <code>&lt;time&gt;</code> tags and specified a <code>datetime</code> attribute so that they'd be machine-readable.</p>
-                <p>Wrapped the list elements nested in the <code>&lt;nav&gt;</code> component in <code>&lt;menu&gt;</code> tags in place of <code>&lt;ul&gt;</code> tags because they're more semantic. Though, <a href="https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/menu">MDN does clarify</a> that they're treated no differently by browsers or in the accessibility tree (perhaps for the time being; maybe it'll become a <em>best practice</em> sometime in the future).</p>
+                <p>Wrapped the list elements nested in the <code>&lt;nav&gt;</code> component in <code>&lt;menu&gt;</code> tags in place of <code>&lt;ul&gt;</code> tags because they're more semantic. Though, <a href="https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/menu" target="_blank">MDN does clarify (opens in new tab)</a> that they're treated no differently by browsers or in the accessibility tree (perhaps for the time being; maybe it'll become a <em>best practice</em> sometime in the future).</p>
                 <p>Updated the titles for all the empty placeholder project pages since I made the mistake of copy-pasting and neglected to make the changes initially.</p>
             </article>
-            <article>
+            <article id="dec0526">
                 <h2><time datetime="2026-12-05">December 05, 2026</time></h2>
                 <p>Updated external links so they'd open out to new tabs. Added a comment in parenthesis to those links to make that behavior more apparent to visitors.</p>
                 <p>Opted to add a <code>&lt;nav&gt;</code> component to the top of the page. Those are placeholders for now, and I've wired them up to link to (mostly) empty pages. Once I start working through some practice projects, I'll update the content, of course. But for now, it'll be there as something I can use to practice setting up internal links and apply CSS to.</p>
             </article>
-            <article>
+            <article id="nov2526">
                 <h2><time datetime="2026-11-25">November 25, 2026</time></h2>
                 <p>I wrapped all of these (blog-like?) entries in <code>&lt;article&gt;</code> tags because I think they fall under the intended use cases described in <a href="https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/article" target="_blank" title="&lt;article&gt; HTML article contents element">MDN's reference page (opens in new tab)</a> for it.</p>
                 <p>I've also gone through and removed list elements from most of the entries in favor of paragraph elements (except where a list is appropriate).</p>
@@ -46,17 +53,17 @@
                         <li><del>And I might want to reconsider restructuring all these entries from lists to something else...</del> I ended up doing this today after all!</li>
                     </ul>
             </article>
-            <article>
+            <article id="nov2226">
                 <h2><time datetime="2026-11-22">November 22, 2026</time></h2>
                     <p>Sent this page through the <a href="https://validator.w3.org/" target="_blank">W3C Markup Validation Service (opens in new tab)</a> and there were a few errors:</p>
                         <ol>
-                            <li>I had my <code>&lt;h2&gt;</code> elements nested inside my lists, but I've now moved them outside. After skimming over <a href="https://html.spec.whatwg.org/#the-hgroup-element" target="_blank">4.3.7 The hgroup element (opens in new tab)</a> in WHATWG's HTML specs, I'm also under the impression that I shouldn't try to make these into <code>&lt;hgroup&gt;</code> elements, either. I'll consider tagging this whole series of entries as individual <code>&lt;section&gt;</code>s of a larger <code>&lt;article&gt;</code>...eventually (see <a href="https://html.spec.whatwg.org/#the-hgroup-element" target="_blank">4.3.3 The section element (opens in new tab)</a> in WHATWG's HTML specs).</li>
+                            <li>I had my <code>&lt;h2&gt;</code> elements nested inside my lists, but I've now moved them outside. After skimming over <a href="https://html.spec.whatwg.org/#the-hgroup-element" target="_blank">4.3.7 The hgroup element (opens in new tab)</a> in <abbr title="Web Hypertext Application Technology Working Group">WHATWG</abbr>'s HTML specs, I'm also under the impression that I shouldn't try to make these into <code>&lt;hgroup&gt;</code> elements, either. I'll consider tagging this whole series of entries as individual <code>&lt;section&gt;</code>s of a larger <code>&lt;article&gt;</code>...eventually (see <a href="https://html.spec.whatwg.org/#the-hgroup-element" target="_blank">4.3.3 The section element (opens in new tab)</a> in <abbr title="Web Hypertext Application Technology Working Group">WHATWG</abbr>'s HTML specs).</li>
                             <li>Inside one of my <code>&lt;meta&gt;</code> elements, I had used the <code>&lt;rel&gt;</code> attribute instead of the <code>&lt;name&gt;</code> attribute for information about the author (me). Same for the <code>&lt;meta&gt;</code> element to which I had added the description.</li>
-                            <li>In the entry for <time datetime="2026-11-15">November 15, 2026</time>, I had an <code>&lt;aside&gt;</code> element nested inside an unordered list, so I've moved it out.</li>
+                            <li>In the <a href="#nov1526">entry for <time datetime="2026-11-15">November 15, 2026</time></a>, I had an <code>&lt;aside&gt;</code> element nested inside an unordered list, so I've moved it out.</li>
                         </ol>
                     <p>Otherwise, there are a number of info-level callouts that trailing slashes do nothing for void elements (primarily my <code>&lt;meta&gt;</code> and <code>&lt;link&gt;</code> elements in the <code>&lt;head&gt;</code>), though <a href="https://github.com/validator/validator/wiki/Markup-%C2%BB-Void-elements#trailing-slashes-directly-preceded-by-unquoted-attribute-values:~:text=%E2%9C%85%20I%20use%20a%20trailing%20slash%20because%20I%20like%20how%20it%20looks." target="blank">liking the way they look (opens in new tab)</a> seems to be a valid enough reason to have them there!</p>
             </article>
-            <article>
+            <article id="nov1926">
                 <h2><time datetime="2026-11-19">November 19, 2026</time></h2>
                     <h3>Future features and mini-projects to add as I go along:</h3>
                         <ul>
@@ -64,28 +71,27 @@
                             <li>Various CSS stylesheets visitors can choose from</li>
                             <li>Exercise: Step through and evaluate against <a href="https://www.w3.org/TR/WCAG21/" target="_blank">WCAG 2.1 criteria (opens in new tab)</a>
                                 <ul>
-                                    <li class="follow-up">Update: Completed! See the <time datetime="2026-11-22">November 22, 2026</time> entry for details.</li>
+                                    <li class="follow-up">Update: Completed! <a href="#nov2226">See the <time datetime="2026-11-22">November 22, 2026</time> entry</a> for details.</li>
                                 </ul>
                             </li>
                         </ul>
             </article>
-            <article>
+            <article id="nov1626">
                 <h2><time datetime="2026-11-16">November 16, 2026</time></h2>
                     <p>Added a link to the <code>&lt;head&gt;</code> for the favicon.</p>
             </article>
-            <article>
+            <article id="nov1526">
                 <h2><time datetime="2026-11-15">November 15, 2026</time></h2>
                     <p>I created a GitHub account, <del>though I likely won't be committing all this today</del>. The primary intent is to get this website up on GitHub Pages for now. And I suppose I'd finally get meaningfully familiar with how to commit my code and all that.</p>
                 <p class="follow-up">Update: OK, I got ahead of myself and did this anyway, but the webpage isn't showing up like I'd expect it to. I'll dedicate time to that tomorrow.</p>
                 <p class="follow-up">Update: OK, I couldn't help myself. Fixed the issue and we're calling it good for tonight.</p>
             </article>
-            <article>
+            <article id="nov1426">
                 <h2><time datetime="2026-11-14">November 14, 2026</time></h2>
                     <p>I'm starting here with Mozilla's <a href="https://developer.mozilla.org/en-US/curriculum/about-curriculum/" target="_blank">MDN front-end development curriculum (opens in new tab)</a>.</p>
-                    <p>Today, I created this HTML homepage in Visual Studio Code from memory to see how well I could recall the essential components of a basic webpage.</p>
+                    <p>Today, I created this HTML homepage in Visual Studio Code from memory to see how well I could recall the essential components of a basic webpage. For the most part, I did alright. But I did forget to add the <code>&lt;meta name="viewport" content="width=device-width"&gt;</code> bit. It's there now!</p>
                     <p class="follow-up">To be fair, I've been practicing throughout the week elsewhere.</p>
                     <!-- At the time I added this entry, I didn't recall how to add nested list elements. A quick search the following day reminded me that I'd need to add *another* <ul> element inside my existing <ul> element. -->
-                    <p>For the most part, I did alright. But I did forget to add the <code>&lt;meta name="viewport" content="width=device-width"&gt;</code> bit. It's there now!</p>
                     <p>I'm using this webpage like a journal. Once I get into forms and JavaScript, I'll add some functionality to allow me to submit entries directly from the page itself.</p>
                     <p class="follow-up">Update, <time datetime="2026-11-23">November 23, 2026</time>: Actually, that last one might be a bad idea!</p>
             </article>
