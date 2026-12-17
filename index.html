@@ -21,8 +21,15 @@
         <main>
             <h1>This is a journal.</h1>
             <p>Hi there. This website follows my progress as I re-learn and expand upon web dev technologies and more. I'm building it as I go along as an exercise in applying those concepts. I have lots of ideas and aspirations, but I'll focus on one thing at a time (here, anyway). Expect mistakes!</p>
-            <p>The state of things now: I'm digging into <abbr title="HyperText Markup Language">HTML</abbr>.</p>
+            <p>The state of things now: I've wrapped up the <abbr title="HyperText Markup Language">HTML</abbr> portion of MDN's curriculum.</p>
             <p>What's on the horizon: <abbr title="Cascading Style Sheets">CSS</abbr>!</p>
+            <article id="dec1626">
+                <h2><time datetime="2026-12-16">December 16, 2026</time></h2>
+                <p>Added a <em>nonfunctional</em> form to the bottom of the page. Eventually I'll wire it up so that it's actionable, but for now it's just there as a prop I can use to practice HTML and style with CSS.</p>
+                <p>For the fields, I specified a <code>maxlength</code> value and specialized input types for some built-in client-side validation — minus the JavaScript, which will come later. In setting those limits, I tried to consider valid or common use cases. Though, for certain exceptional cases (<a href="https://www.guinnessworldrecords.com/world-records/67285-longest-personal-name" target="_blank">check out the Guinness World Record (opens in new tab)</a> for the longest name), I'd need to think a bit longer about how to practically address them.</p>
+                <p>I learned that <code>&lt;input type="color"&gt;</code> is a thing. I'll keep it in mind for when I get around to that color palette generator feature (<a href="#nov1926">read the November 19, 2026 entry</a>).</p>
+                <p>This is the last entry for introductory HTML as I continue to work through the MDN curriculum. Next time I update this page, I'll be introducing CSS!</p>
+            </article>
             <article id="dec0926">
                 <h2><time datetime="2026-12-09">December 09, 2026</time></h2>
                 <p>Updated the file structure so that my placeholder project pages would be inside their own directories. Renamed the pages themselves to <code>index.html</code>. Updated the menu links (<em>and favicon!</em>) to reflect these changes.</p>
@@ -57,8 +64,13 @@
                 <h2><time datetime="2026-11-22">November 22, 2026</time></h2>
                     <p>Sent this page through the <a href="https://validator.w3.org/" target="_blank">W3C Markup Validation Service (opens in new tab)</a> and there were a few errors:</p>
                         <ol>
-                            <li>I had my <code>&lt;h2&gt;</code> elements nested inside my lists, but I've now moved them outside. After skimming over <a href="https://html.spec.whatwg.org/#the-hgroup-element" target="_blank">4.3.7 The hgroup element (opens in new tab)</a> in <abbr title="Web Hypertext Application Technology Working Group">WHATWG</abbr>'s HTML specs, I'm also under the impression that I shouldn't try to make these into <code>&lt;hgroup&gt;</code> elements, either. I'll consider tagging this whole series of entries as individual <code>&lt;section&gt;</code>s of a larger <code>&lt;article&gt;</code>...eventually (see <a href="https://html.spec.whatwg.org/#the-hgroup-element" target="_blank">4.3.3 The section element (opens in new tab)</a> in <abbr title="Web Hypertext Application Technology Working Group">WHATWG</abbr>'s HTML specs).</li>
-                            <li>Inside one of my <code>&lt;meta&gt;</code> elements, I had used the <code>&lt;rel&gt;</code> attribute instead of the <code>&lt;name&gt;</code> attribute for information about the author (me). Same for the <code>&lt;meta&gt;</code> element to which I had added the description.</li>
+                            <li>I had my <code>&lt;h2&gt;</code> elements nested inside my lists, but I've now moved them outside. After skimming over <a href="https://html.spec.whatwg.org/#the-hgroup-element" target="_blank">4.3.7 The hgroup element (opens in new tab)</a> in <abbr title="Web Hypertext Application Technology Working Group">WHATWG</abbr>'s HTML specs, I'm also under the impression that I shouldn't try to make these into <code>&lt;hgroup&gt;</code> elements, either. I'll consider tagging this whole series of entries as individual <code>&lt;section&gt;</code>s of a larger <code>&lt;article&gt;</code>...eventually (see <a href="https://html.spec.whatwg.org/#the-hgroup-element" target="_blank">4.3.3 The section element (opens in new tab)</a> in <abbr title="Web Hypertext Application Technology Working Group">WHATWG</abbr>'s HTML specs).
+                                <ul>
+                                    <li class="follow-up">Update: I ended up wapping these entries in <code>&lt;article&gt;</code> tags a couple days later. <a href="#nov2526">Read the November 25, 2026 entry</a> for details.</li>
+                                    <li class="follow-up">December 16, 2026: Full disclosure — I had my <code>&lt;ul&gt;</code> element as a child of this ordered list, which threw a validation error, and when I didn't immediately grasp the issue, relied on a visit to <a href="https://stackoverflow.com/questions/39398330/nesting-a-ul-inside-an-ol" target="_blank">StackOverview (opens in new tab)</a> to help explain what the problem was. This unordered list is now nested inside the <code>&lt;li&gt;</code> element of the parent ordered list.</li>
+                                </ul>
+                            </li>
+                            <li>Inside one of my <code>&lt;meta&gt;</code> elements, I had used the <code>rel</code> attribute instead of the <code>name</code> attribute for information about the author (me). Same for the <code>&lt;meta&gt;</code> element to which I had added the description.</li>
                             <li>In the <a href="#nov1526">entry for <time datetime="2026-11-15">November 15, 2026</time></a>, I had an <code>&lt;aside&gt;</code> element nested inside an unordered list, so I've moved it out.</li>
                         </ol>
                     <p>Otherwise, there are a number of info-level callouts that trailing slashes do nothing for void elements (primarily my <code>&lt;meta&gt;</code> and <code>&lt;link&gt;</code> elements in the <code>&lt;head&gt;</code>), though <a href="https://github.com/validator/validator/wiki/Markup-%C2%BB-Void-elements#trailing-slashes-directly-preceded-by-unquoted-attribute-values:~:text=%E2%9C%85%20I%20use%20a%20trailing%20slash%20because%20I%20like%20how%20it%20looks." target="blank">liking the way they look (opens in new tab)</a> seems to be a valid enough reason to have them there!</p>
@@ -71,7 +83,7 @@
                             <li>Various CSS stylesheets visitors can choose from</li>
                             <li>Exercise: Step through and evaluate against <a href="https://www.w3.org/TR/WCAG21/" target="_blank">WCAG 2.1 criteria (opens in new tab)</a>
                                 <ul>
-                                    <li class="follow-up">Update: Completed! <a href="#nov2226">See the <time datetime="2026-11-22">November 22, 2026</time> entry</a> for details.</li>
+                                    <li class="follow-up">Update: Completed! <a href="#nov2226">Read the <time datetime="2026-11-22">November 22, 2026</time> entry</a> for details.</li>
                                 </ul>
                             </li>
                         </ul>
@@ -95,13 +107,43 @@
                     <p>I'm using this webpage like a journal. Once I get into forms and JavaScript, I'll add some functionality to allow me to submit entries directly from the page itself.</p>
                     <p class="follow-up">Update, <time datetime="2026-11-23">November 23, 2026</time>: Actually, that last one might be a bad idea!</p>
             </article>
+            
             <!-- I should consider whether the content below should be an aside -->
+            
             <h2>An informal list of resources and references:</h2>
             <ol>
                 <li><a href="https://developer.mozilla.org/en-US/curriculum/" target="_blank">MDN front-end development curriculum (opens in new tab)</a></li>
                 <li><a href="https://www.w3.org/TR/WCAG21/" target="_blank">WCAG 2.1 criteria (opens in new tab)</a></li>
                 <li><a href="https://validator.w3.org/" target="_blank">W3C Markup Validation Service (opens in new tab)</a></li>
             </ol>
+            
+            <!-- Non-functional form (for the time being). This mainly serves as a prop for HTML and CSS practice. -->
+            
+            <form>
+                <h2>Get in touch:</h2>
+
+                <p>Full disclosure — this form is not currently functional. <a href="#dec1626">See the December 16, 2026 entry</a> for context.</p>
+
+                <p>
+                    <label for="contact-name">Name (required)</label>
+                    <input type="text" id="contact-name" name="contact-name" required maxlength="100" />
+                </p>
+
+                <p>
+                    <label for="contact-email">Email address (required)</label>
+                    <input type="email" id="contact-email" name="contact-email" required maxlength="75" />
+                </p>
+
+                <p>
+                    <label for="contact-comments">Comments (required)</label>
+                    <textarea id="contact-comments" required minlength="12" maxlength="500"></textarea>
+                </p>
+
+                <p>
+                    <button type="submit">Submit form</button>
+                </p>
+            </form>
+
         </main>
         <footer>
             <p>&copy; <time datetime="2026">2026</time> Tatyana Goltvyanitsa. All rights reserved.</p>
