@@ -1,0 +1,40 @@
+body {
+    background-color: #FFF5FC;
+    color: #002626;
+    font-family: sans-serif;
+}
+
+h1, h2 {
+    font-family: serif;
+}
+
+.follow-up {
+    background-color: #FFD6F1;
+    border-radius: 3px;
+    padding: 5px;
+    margin-left: 15px;
+}
+
+li .follow-up {
+    margin-left: 0px;
+    margin-bottom: 10px;
+    margin-top: 5px;
+}
+
+a {
+    color: #2961D9;
+}
+
+a:hover {
+    text-decoration: none;
+}
+
+a:visited {
+    color: rebeccapurple;
+}
+
+code {
+    background-color: white;
+    border-radius: 3px;
+    padding: 2px;
+}

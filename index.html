@@ -7,6 +7,7 @@
         <meta name="author" content="Tatyana" />
         <meta name="description" content="Demo website put together by Tatyana to support learning of common web dev technologies, such as HTML, CSS, and JavaScript (especially JavaScript)." />
         <link rel="icon" href="images/favicon.jpg" type="image/x-icon" />
+        <link rel="stylesheet" href="styles/styles.css" />
     </head>
     <body>
         <!-- No header content yet; will be added here eventually; placeholder links in the nav for now -->
@@ -21,8 +22,53 @@
         <main>
             <h1>This is a journal.</h1>
             <p>Hi there. This website follows my progress as I re-learn and expand upon web dev technologies and more. I'm building it as I go along as an exercise in applying those concepts. I have lots of ideas and aspirations, but I'll focus on one thing at a time (here, anyway). Expect mistakes!</p>
-            <p>The state of things now: I've wrapped up the <abbr title="HyperText Markup Language">HTML</abbr> portion of MDN's curriculum.</p>
-            <p>What's on the horizon: <abbr title="Cascading Style Sheets">CSS</abbr>!</p>
+            <p>What's going on now: Digging in to <abbr title="Cascading Style Sheets">CSS</abbr>.</p>
+            <p>What's coming up next: JavaScript / TypeScript!</p>
+
+            <table>
+                <caption>What's been studied so far</caption>
+
+                <thead>
+                    <tr>
+                        <th scope="col">Technology</th>
+                        <th scope="col">Primary resource</th>
+                        <th scope="col">Start date</th>
+                        <th scope="col">Completed date</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td><abbr title="HyperText Markup Language">HTML</abbr></td>
+                        <td><a href="https://developer.mozilla.org/en-US/curriculum/" target="_blank">MDN curriculum (opens in new tab)</a></td>
+                        <td><time datetime="2026-11-14">Nov. 14, 2026</time></td>
+                        <td><time datetime="2026-12-16">Dec. 16, 2026</time></td>
+                    </tr>
+
+                    <tr>
+                        <td><abbr title="Cascading Style Sheets">CSS</abbr></td>
+                        <td><a href="https://developer.mozilla.org/en-US/curriculum/" target="_blank">MDN curriculum (opens in new tab)</a></td>
+                        <td><time datetime="2026-12-19">Dec. 19, 2026</time></td>
+                        <td>In progress</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <!-- ARTICLE TEMPLATE BELOW THIS LINE
+
+            <article id="">
+                <h2><time datetime=""></time></h2>
+                <p></p>
+            </article>
+
+            -->
+
+            <article id="dec1926">
+                <h2><time datetime="2026-12-19">December 19, 2026</time></h2>
+                <p>I didn't feel that I had a reason to add a table to this journal, but I could use the practice and needed something to target with CSS. So I added one up at the top of the page just after the main opening paragraph. As the table grows over time, it'll be a neat exercise to ensure it doesn't become an obstacle for visitors navigating the page.</p>
+                <p>Applied some minor cosmetic updates to the page with CSS just to start with: colors, font families, link hover, etc. Looking forward to doing more with the layout.</p>
+            </article>
+
             <article id="dec1626">
                 <h2><time datetime="2026-12-16">December 16, 2026</time></h2>
                 <p>Added a <em>nonfunctional</em> form to the bottom of the page. Eventually I'll wire it up so that it's actionable, but for now it's just there as a prop I can use to practice HTML and style with CSS.</p>
