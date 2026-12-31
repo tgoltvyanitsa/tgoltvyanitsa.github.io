@@ -1,8 +1,126 @@
+/* BEM styles */
+
+/* BEM global styles
+
+.html {
+
+}
+
+.body {
+
+}
+
+/* BEM nav menu
+
+.nav {
+
+}
+
+.nav__list {
+
+}
+
+.nav__item {
+
+}
+
+.nav__link {
+
+}
+
+/* BEM main content
+
+.main {
+
+}
+
+.main__header {
+
+}
+
+/* BEM table
+
+.table {
+
+}
+
+.table__caption {
+
+}
+
+.table__head {
+
+}
+
+.table__header {
+
+}
+
+.table__row {
+
+}
+
+.table__body {
+
+}
+
+.table__data {
+
+}
+
+/* BEM article
+
+.article {
+
+}
+
+.article__header {
+
+}
+
+/* BEM form
+
+.form {
+
+}
+
+.form__header {
+
+}
+
+.form__label {
+
+}
+
+.form__input {
+
+}
+
+.form__button {
+
+}
+
+/* BEM footer
+
+.footer {
+
+}
+
+*/
+
+html {
+    box-sizing: border-box;
+    width: 80%;
+    margin: 0 auto;
+}
+
 body {
     background-color: oklch(0.9654 0.0025 48.72);
     color: oklch(0.0986 0.0063 72.53);
     font-family: sans-serif;
 }
+
+/* Pseudo-class :heading not yet supported by all major browsers: https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Selectors/:heading */
 
 h1, h2 {
     font-family: serif;
@@ -43,10 +161,23 @@ p, li {
 
 menu li {
     list-style: none;
+    display: inline-block;
+    padding: 0 5px;
 }
 
 th, td {
     padding: 7px;
+}
+
+article {
+    padding-bottom: 10px;
+    border-bottom: 3px solid oklch(0.4641 0.1709 33.06);
+}
+
+article:nth-of-type(1) {
+    margin-top: 30px;
+    padding-top: 10px;
+    border-top: 3px solid oklch(0.4641 0.1709 33.06);
 }
 
 /* Dec. 22, 2026 Figure: color-blocked divs */

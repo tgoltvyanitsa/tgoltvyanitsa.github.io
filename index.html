@@ -1,214 +1,642 @@
 <!doctype html>
-<html lang="en-US">
-    <head>
-        <meta charset="utf-8" />
-        <meta name="viewport" content="width=device-width" />
-        <title>Home | Tatyana's web dev journal</title>
-        <meta name="author" content="Tatyana" />
-        <meta name="description" content="Demo website put together by Tatyana to support learning of common web dev technologies, such as HTML, CSS, and JavaScript (especially JavaScript)." />
-        <link rel="icon" href="images/favicon.jpg" type="image/x-icon" />
-        <link rel="stylesheet" href="styles/styles.css" />
-    </head>
-    <body>
-        <!-- No header content yet; will be added here eventually; placeholder links in the nav for now -->
-        <nav>
-            <!-- Opting to use <menu> rather than <ul> in the nav given it's more semantic, though MDN docs clarify that the two are treated no differently by browsers or the accessibility tree. -->
-            <menu>
-                <li><a href="project1/index.html">Empty project page 1</a></li>
-                <li><a href="project2/index.html">Empty project page 2</a></li>
-                <li><a href="project3/index.html">Empty project page 3</a></li>
-            </menu>
-        </nav>
-        <main>
-            <h1>This is a journal.</h1>
-            <p>Hi there. This website follows my progress as I re-learn and expand upon web dev technologies and more. I'm building it as I go along as an exercise in applying those concepts. I have lots of ideas and aspirations, but I'll focus on one thing at a time (here, anyway). Expect mistakes!</p>
-            <p>What's going on now: Digging in to <abbr title="Cascading Style Sheets">CSS</abbr>.</p>
-            <p>What's coming up next: JavaScript / TypeScript!</p>
 
-            <table>
-                <caption>What's been studied so far</caption>
+<html lang="en-US" class="html">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width" />
+    <title>Home | Tatyana's web dev journal</title>
+    <meta name="author" content="Tatyana" />
+    <meta
+      name="description"
+      content="Demo website put together by Tatyana to support learning of common web dev technologies, such as HTML, CSS, and JavaScript (especially JavaScript)."
+    />
+    <link rel="icon" href="images/favicon.jpg" type="image/x-icon" />
+    <link rel="stylesheet" href="styles/normalize.css" />
+    <link rel="stylesheet" href="styles/styles.css" />
+  </head>
 
-                <thead>
-                    <tr>
-                        <th scope="col">Technology</th>
-                        <th scope="col">Primary resource</th>
-                        <th scope="col">Start date</th>
-                        <th scope="col">Completed date</th>
-                    </tr>
-                </thead>
+  <body class="body">
+    <!-- No header content yet; will be added here eventually; placeholder links in the nav for now -->
 
-                <tbody>
-                    <tr>
-                        <td><abbr title="HyperText Markup Language">HTML</abbr></td>
-                        <td><a href="https://developer.mozilla.org/en-US/curriculum/" target="_blank">MDN curriculum (opens new tab)</a></td>
-                        <td><time datetime="2026-11-14">Nov. 14, 2026</time></td>
-                        <td><time datetime="2026-12-16">Dec. 16, 2026</time></td>
-                    </tr>
+    <nav class="nav">
+      <!-- Opting to use <menu> rather than <ul> in the nav given it's more semantic, though MDN docs clarify that the two are treated no differently by browsers or the accessibility tree. -->
+      <menu class="nav__list">
+        <li class="nav__item">
+          <a href="project1/index.html" class="nav__link"
+            >Empty project page 1</a
+          >
+        </li>
+        <li class="nav__item">
+          <a href="project2/index.html" class="nav__link"
+            >Empty project page 2</a
+          >
+        </li>
+        <li class="nav__item">
+          <a href="project3/index.html" class="nav__link"
+            >Empty project page 3</a
+          >
+        </li>
+      </menu>
+    </nav>
 
-                    <tr>
-                        <td><abbr title="Cascading Style Sheets">CSS</abbr></td>
-                        <td><a href="https://developer.mozilla.org/en-US/curriculum/" target="_blank">MDN curriculum (opens new tab)</a></td>
-                        <td><time datetime="2026-12-19">Dec. 19, 2026</time></td>
-                        <td>In progress</td>
-                    </tr>
-                </tbody>
-            </table>
+    <main class="main">
+      <h1 class="main__header">This is a journal.</h1>
+      <p>
+        Hi there. This website follows my progress as I re-learn and expand upon
+        web dev technologies and more. I'm building it as I go along as an
+        exercise in applying those concepts. I have lots of ideas and
+        aspirations, but I'll focus on one thing at a time (here, anyway).
+        Expect mistakes!
+      </p>
+      <p>
+        What's going on now: Digging in to
+        <abbr title="Cascading Style Sheets">CSS</abbr>.
+      </p>
+      <p>What's coming up next: JavaScript / TypeScript!</p>
 
-            <!-- ARTICLE TEMPLATE BELOW THIS LINE
+      <table class="table">
+        <caption class="table__caption">
+          What's been studied so far
+        </caption>
 
-            <article id="">
-                <h2><time datetime=""></time></h2>
+        <thead class="table__head">
+          <tr class="table__row">
+            <th scope="col" class="table__header">Technology</th>
+            <th scope="col" class="table__header">Primary resource</th>
+            <th scope="col" class="table__header">Start date</th>
+            <th scope="col" class="table__header">Completed date</th>
+          </tr>
+        </thead>
+
+        <tbody class="table__body">
+          <tr class="table__row">
+            <td class="table__data">
+              <abbr title="HyperText Markup Language">HTML</abbr>
+            </td>
+            <td class="table__data">
+              <a
+                href="https://developer.mozilla.org/en-US/curriculum/"
+                target="_blank"
+                >MDN curriculum (opens new tab)</a
+              >
+            </td>
+            <td class="table__data">
+              <time datetime="2026-11-14">Nov. 14, 2026</time>
+            </td>
+            <td class="table__data">
+              <time datetime="2026-12-16">Dec. 16, 2026</time>
+            </td>
+          </tr>
+
+          <tr class="table__row">
+            <td class="table__data">
+              <abbr title="Cascading Style Sheets">CSS</abbr>
+            </td>
+            <td class="table__data">
+              <a
+                href="https://developer.mozilla.org/en-US/curriculum/"
+                target="_blank"
+                >MDN curriculum (opens new tab)</a
+              >
+            </td>
+            <td class="table__data">
+              <time datetime="2026-12-19">Dec. 19, 2026</time>
+            </td>
+            <td class="table__data">In progress</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <!-- ARTICLE TEMPLATE BELOW THIS LINE
+
+            <article id="" class="article">
+                <h2 class="article__header">
+                    <time datetime=""></time>
+                </h2>
                 <p></p>
             </article>
 
             -->
 
-            <article id="dec2226">
-                <h2><time datetime="2026-12-22">December 22, 2026</time></h2>
-                <p>Generally, I've always specified colors using HEX codes (e.g. <code>#000000</code>). I'm going to try working with something more interesting: <code>oklch()</code></p>
-                <p>I won't pretend I have a meaningful understanding of how it works just yet, but I believe the gist of it is that the colors are perceived to be more uniform, which helps make calculated/derived colors more predictable (and I think you get brighter colors are more modern screens). <a href="https://oklch.com/" target="_blank">OKLCH Color Picker & Converter (opens new tab)</a> is a handy place to convert HEX codes to OKLCH.</p>
-                <figure>
-                    <figcaption>Five squares colored to represent the palette applied to the website</figcaption>
-                    <div class="light-grey"></div>
-                    <div class="white"></div>
-                    <div class="dark-font"></div>
-                    <div class="vibrant-green"></div>
-                    <div class="deep-orange"></div>
-                </figure>
-                <p>Even though my style sheet is currently very basic, I'm already reminded why I was so excited about <abbr title="Syntactically Awesome Style Sheets">SASS</abbr> back in the day when I gave it a whirl initially. I'll make a mess of this sheet first and then rework it afterward with SASS (and probably incorporate <abbr title="Object Oriented CSS">OOCSS</abbr> practices, too; MDN shared a link to a <a href="https://github.com/stubbornella/oocss/wiki" target="_blank">GitHub page (opens new tab)</a> detailing the framework).</p>
-            </article>            
+      <article id="dec2726" class="article">
+        <h2 class="article__header">
+          <time datetime="2026-12-27">December 30, 2026</time>
+        </h2>
+        <p>
+          Added a copy of the normalize.css style sheet to this site.
+          <a href="https://necolas.github.io/normalize.css/" source="_blank"
+            >See the project page (opens new tab)</a
+          >
+          for more information.
+        </p>
+        <p>
+          I was experimenting with adding pieces like <code>margin: 0</code> and
+          adjusting line height but, knowing a more robust and comprehensive
+          solution already existed, figured it would be best to adopt that.
+          Though, I may consolidate the style sheets into one over time and omit
+          the pieces from normalize.css that my simple website doesn't need.
+        </p>
+        <p>
+          The more I thought about it, the more I started to feel anxiety about
+          not structuring things sensibly from the get-go. So, instead of
+          waiting to fix up my style sheet(s?) until after I felt good enough
+          about where things were, I'll try to incorporate ideas from
+          <abbr title="Block, Element, Modifier">BEM</abbr> now.
+          <a href="https://en.bem.info/methodology/quick-start/" source="_blank"
+            >See the website detailing the methodology (opens new tab)</a
+          >
+          for details. You may notice that both the HTML and CSS are in a messy
+          transitional period at this time.
+        </p>
+        <p>
+          I'm also adopting the <code>box sizing: border-box</code> alternative
+          to save myself from having to do tedious math every time I want to adjust
+          sizing and positioning.
+        </p>
+      </article>
 
-            <article id="dec1926">
-                <h2><time datetime="2026-12-19">December 19, 2026</time></h2>
-                <p>I didn't feel that I had a reason to add a table to this journal, but I could use the practice and needed something to target with CSS. So I added one up at the top of the page just after the main opening paragraph. As the table grows over time, it'll be a neat exercise to ensure it doesn't become an obstacle for visitors navigating the page.</p>
-                <p>Applied some minor cosmetic updates to the page with CSS just to start with: colors, font families, link hover, etc. Looking forward to doing more with the layout.</p>
-            </article>
+      <article id="dec2226" class="article">
+        <h2 class="article__header">
+          <time datetime="2026-12-22">December 22, 2026</time>
+        </h2>
+        <p>
+          Generally, I've always specified colors using HEX codes (e.g.
+          <code>#000000</code>). I'm going to try working with something more
+          interesting: <code>oklch()</code>
+        </p>
+        <p>
+          I won't pretend I have a meaningful understanding of how it works just
+          yet, but I believe the gist of it is that the colors are perceived to
+          be more uniform, which helps make calculated/derived colors more
+          predictable (and I think you get brighter colors are more modern
+          screens).
+          <a href="https://oklch.com/" target="_blank"
+            >OKLCH Color Picker & Converter (opens new tab)</a
+          >
+          is a handy place to convert HEX codes to OKLCH.
+        </p>
+        <figure>
+          <figcaption>
+            Five squares colored to represent the palette applied to the website
+          </figcaption>
+          <div class="light-grey"></div>
+          <div class="white"></div>
+          <div class="dark-font"></div>
+          <div class="vibrant-green"></div>
+          <div class="deep-orange"></div>
+        </figure>
+        <p>
+          Even though my style sheet is currently very basic, I'm already
+          reminded why I was so excited about
+          <abbr title="Syntactically Awesome Style Sheets">SASS</abbr> back in
+          the day when I gave it a whirl initially. I'll make a mess of this
+          sheet first and then rework it afterward with SASS (and probably
+          incorporate <abbr title="Object Oriented CSS">OOCSS</abbr> practices,
+          too; MDN shared a link to a
+          <a href="https://github.com/stubbornella/oocss/wiki" target="_blank"
+            >GitHub page (opens new tab)</a
+          >
+          detailing the framework).
+        </p>
+      </article>
 
-            <article id="dec1626">
-                <h2><time datetime="2026-12-16">December 16, 2026</time></h2>
-                <p>Added a <em>nonfunctional</em> form to the bottom of the page. Eventually I'll wire it up so that it's actionable, but for now it's just there as a prop I can use to practice HTML and style with CSS.</p>
-                <p>For the fields, I specified a <code>maxlength</code> value and specialized input types for some built-in client-side validation — minus the JavaScript, which will come later. In setting those limits, I tried to consider valid or common use cases. Though, for certain exceptional cases (<a href="https://www.guinnessworldrecords.com/world-records/67285-longest-personal-name" target="_blank">check out the Guinness World Record (opens new tab)</a> for the longest name), I'd need to think a bit longer about how to practically address them.</p>
-                <p>I learned that <code>&lt;input type="color"&gt;</code> is a thing. I'll keep it in mind for when I get around to that color palette generator feature (<a href="#nov1926">read the November 19, 2026 entry</a>).</p>
-                <p>This is the last entry for introductory HTML as I continue to work through the MDN curriculum. Next time I update this page, I'll be introducing CSS!</p>
-            </article>
-            <article id="dec0926">
-                <h2><time datetime="2026-12-09">December 09, 2026</time></h2>
-                <p>Updated the file structure so that my placeholder project pages would be inside their own directories. Renamed the pages themselves to <code>index.html</code>. Updated the menu links (<em>and favicon!</em>) to reflect these changes.</p>
-                <p>Added <code>id</code> attributes to the <code>&lt;article&gt;</code> elements so I can link to specific entries when I reference them.</p>
-                <h3>More potential future features:</h3>
-                <p>I experienced firsthand that adding <code>id</code>s manually to HTML can be an error-prone process. I'm sure a solution exists already, but maybe it'd be a neat exercise to try to solve programatically behind the scenes.</p>
-            </article>
-            <article id="dec0726">
-                <h2><time datetime="2026-12-07">December 07, 2026</time></h2>
-                <p>Wrapped all the dates in <code>&lt;time&gt;</code> tags and specified a <code>datetime</code> attribute so that they'd be machine-readable.</p>
-                <p>Wrapped the list elements nested in the <code>&lt;nav&gt;</code> component in <code>&lt;menu&gt;</code> tags in place of <code>&lt;ul&gt;</code> tags because they're more semantic. Though, <a href="https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/menu" target="_blank">MDN does clarify (opens new tab)</a> that they're treated no differently by browsers or in the accessibility tree (perhaps for the time being; maybe it'll become a <em>best practice</em> sometime in the future).</p>
-                <p>Updated the titles for all the empty placeholder project pages since I made the mistake of copy-pasting and neglected to make the changes initially.</p>
-            </article>
-            <article id="dec0526">
-                <h2><time datetime="2026-12-05">December 05, 2026</time></h2>
-                <p>Updated external links so they'd open out to new tabs. Added a comment in parenthesis to those links to make that behavior more apparent to visitors.</p>
-                <p>Opted to add a <code>&lt;nav&gt;</code> component to the top of the page. Those are placeholders for now, and I've wired them up to link to (mostly) empty pages. Once I start working through some practice projects, I'll update the content, of course. But for now, it'll be there as something I can use to practice setting up internal links and apply CSS to.</p>
-            </article>
-            <article id="nov2526">
-                <h2><time datetime="2026-11-25">November 25, 2026</time></h2>
-                <p>I wrapped all of these (blog-like?) entries in <code>&lt;article&gt;</code> tags because I think they fall under the intended use cases described in <a href="https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/article" target="_blank" title="&lt;article&gt; HTML article contents element">MDN's reference page (opens new tab)</a> for it.</p>
-                <p>I've also gone through and removed list elements from most of the entries in favor of paragraph elements (except where a list is appropriate).</p>
-                <p>Similarly, I've replaced the <code>&lt;aside&gt;</code> elements with paragraph elements because the content was still directly related to the main content of this page. I've temporarily added <code>class="follow-up"</code> to those items so that when I do apply CSS styling, I can style them to look more like comments I was making after-the-fact. There's probably a better solution here for that purpose, but I will address it another time.</p>
-                <h3>More potential future features:</h3>
-                    <ul>
-                        <li>Sorting for these entries</li>
-                        <li>CSS stylesheets applied during different times of the day</li>
-                        <li><del>And I might want to reconsider restructuring all these entries from lists to something else...</del> I ended up doing this today after all!</li>
-                    </ul>
-            </article>
-            <article id="nov2226">
-                <h2><time datetime="2026-11-22">November 22, 2026</time></h2>
-                    <p>Sent this page through the <a href="https://validator.w3.org/" target="_blank">W3C Markup Validation Service (opens new tab)</a> and there were a few errors:</p>
-                        <ol>
-                            <li>I had my <code>&lt;h2&gt;</code> elements nested inside my lists, but I've now moved them outside. After skimming over <a href="https://html.spec.whatwg.org/#the-hgroup-element" target="_blank">4.3.7 The hgroup element (opens new tab)</a> in <abbr title="Web Hypertext Application Technology Working Group">WHATWG</abbr>'s HTML specs, I'm also under the impression that I shouldn't try to make these into <code>&lt;hgroup&gt;</code> elements, either. I'll consider tagging this whole series of entries as individual <code>&lt;section&gt;</code>s of a larger <code>&lt;article&gt;</code>...eventually (see <a href="https://html.spec.whatwg.org/#the-hgroup-element" target="_blank">4.3.3 The section element (opens new tab)</a> in <abbr title="Web Hypertext Application Technology Working Group">WHATWG</abbr>'s HTML specs).
-                                <ul>
-                                    <li class="follow-up">Update: I ended up wapping these entries in <code>&lt;article&gt;</code> tags a couple days later. <a href="#nov2526">Read the November 25, 2026 entry</a> for details.</li>
-                                    <li class="follow-up">December 16, 2026: Full disclosure — I had my <code>&lt;ul&gt;</code> element as a child of this ordered list, which threw a validation error, and when I didn't immediately grasp the issue, relied on a visit to <a href="https://stackoverflow.com/questions/39398330/nesting-a-ul-inside-an-ol" target="_blank">StackOverview (opens new tab)</a> to help explain what the problem was. This unordered list is now nested inside the <code>&lt;li&gt;</code> element of the parent ordered list.</li>
-                                </ul>
-                            </li>
-                            <li>Inside one of my <code>&lt;meta&gt;</code> elements, I had used the <code>rel</code> attribute instead of the <code>name</code> attribute for information about the author (me). Same for the <code>&lt;meta&gt;</code> element to which I had added the description.</li>
-                            <li>In the <a href="#nov1526">entry for <time datetime="2026-11-15">November 15, 2026</time></a>, I had an <code>&lt;aside&gt;</code> element nested inside an unordered list, so I've moved it out.</li>
-                        </ol>
-                    <p>Otherwise, there are a number of info-level callouts that trailing slashes do nothing for void elements (primarily my <code>&lt;meta&gt;</code> and <code>&lt;link&gt;</code> elements in the <code>&lt;head&gt;</code>), though <a href="https://github.com/validator/validator/wiki/Markup-%C2%BB-Void-elements#trailing-slashes-directly-preceded-by-unquoted-attribute-values:~:text=%E2%9C%85%20I%20use%20a%20trailing%20slash%20because%20I%20like%20how%20it%20looks." target="blank">liking the way they look (opens new tab)</a> seems to be a valid enough reason to have them there!</p>
-            </article>
-            <article id="nov1926">
-                <h2><time datetime="2026-11-19">November 19, 2026</time></h2>
-                    <h3>Future features and mini-projects to add as I go along:</h3>
-                        <ul>
-                            <li>Color palette generator</li>
-                            <li>Various CSS stylesheets visitors can choose from</li>
-                            <li>Exercise: Step through and evaluate against <a href="https://www.w3.org/TR/WCAG21/" target="_blank">WCAG 2.1 criteria (opens new tab)</a>
-                                <ul>
-                                    <li class="follow-up">Update: Completed! <a href="#nov2226">Read the <time datetime="2026-11-22">November 22, 2026</time> entry</a> for details.</li>
-                                </ul>
-                            </li>
-                        </ul>
-            </article>
-            <article id="nov1626">
-                <h2><time datetime="2026-11-16">November 16, 2026</time></h2>
-                    <p>Added a link to the <code>&lt;head&gt;</code> for the favicon.</p>
-            </article>
-            <article id="nov1526">
-                <h2><time datetime="2026-11-15">November 15, 2026</time></h2>
-                    <p>I created a GitHub account, <del>though I likely won't be committing all this today</del>. The primary intent is to get this website up on GitHub Pages for now. And I suppose I'd finally get meaningfully familiar with how to commit my code and all that.</p>
-                <p class="follow-up">Update: OK, I got ahead of myself and did this anyway, but the webpage isn't showing up like I'd expect it to. I'll dedicate time to that tomorrow.</p>
-                <p class="follow-up">Update: OK, I couldn't help myself. Fixed the issue and we're calling it good for tonight.</p>
-            </article>
-            <article id="nov1426">
-                <h2><time datetime="2026-11-14">November 14, 2026</time></h2>
-                    <p>I'm starting here with Mozilla's <a href="https://developer.mozilla.org/en-US/curriculum/about-curriculum/" target="_blank">MDN front-end development curriculum (opens new tab)</a>.</p>
-                    <p>Today, I created this HTML homepage in Visual Studio Code from memory to see how well I could recall the essential components of a basic webpage. For the most part, I did alright. But I did forget to add the <code>&lt;meta name="viewport" content="width=device-width"&gt;</code> bit. It's there now!</p>
-                    <p class="follow-up">To be fair, I've been practicing throughout the week elsewhere.</p>
-                    <!-- At the time I added this entry, I didn't recall how to add nested list elements. A quick search the following day reminded me that I'd need to add *another* <ul> element inside my existing <ul> element. -->
-                    <p>I'm using this webpage like a journal. Once I get into forms and JavaScript, I'll add some functionality to allow me to submit entries directly from the page itself.</p>
-                    <p class="follow-up">Update, <time datetime="2026-11-23">November 23, 2026</time>: Actually, that last one might be a bad idea!</p>
-            </article>
-            
-            <!-- I should consider whether the content below should be an aside -->
-            
-            <h2>An informal list of resources and references:</h2>
-            <ol>
-                <li><a href="https://developer.mozilla.org/en-US/curriculum/" target="_blank">MDN front-end development curriculum (opens new tab)</a></li>
-                <li><a href="https://www.w3.org/TR/WCAG21/" target="_blank">WCAG 2.1 criteria (opens new tab)</a></li>
-                <li><a href="https://validator.w3.org/" target="_blank">W3C Markup Validation Service (opens new tab)</a></li>
-                <li><a href="https://oklch.com/" target="_blank">OKLCH Color Picker & Converter (opens new tab)</a></li>
-            </ol>
-            
-            <!-- Non-functional form (for the time being). This mainly serves as a prop for HTML and CSS practice. -->
-            
-            <form>
-                <h2>Get in touch:</h2>
+      <article id="dec1926" class="article">
+        <h2 class="article__header">
+          <time datetime="2026-12-19">December 19, 2026</time>
+        </h2>
+        <p>
+          I didn't feel that I had a reason to add a table to this journal, but
+          I could use the practice and needed something to target with CSS. So I
+          added one up at the top of the page just after the main opening
+          paragraph. As the table grows over time, it'll be a neat exercise to
+          ensure it doesn't become an obstacle for visitors navigating the page.
+        </p>
+        <p>
+          Applied some minor cosmetic updates to the page with CSS just to start
+          with: colors, font families, link hover, etc. Looking forward to doing
+          more with the layout.
+        </p>
+      </article>
 
-                <p>Full disclosure — this form is not currently functional. <a href="#dec1626">See the December 16, 2026 entry</a> for context.</p>
+      <article id="dec1626" class="article">
+        <h2 class="article__header">
+          <time datetime="2026-12-16">December 16, 2026</time>
+        </h2>
+        <p>
+          Added a <em>nonfunctional</em> form to the bottom of the page.
+          Eventually I'll wire it up so that it's actionable, but for now it's
+          just there as a prop I can use to practice HTML and style with CSS.
+        </p>
+        <p>
+          For the fields, I specified a <code>maxlength</code> value and
+          specialized input types for some built-in client-side validation —
+          minus the JavaScript, which will come later. In setting those limits,
+          I tried to consider valid or common use cases. Though, for certain
+          exceptional cases (<a
+            href="https://www.guinnessworldrecords.com/world-records/67285-longest-personal-name"
+            target="_blank"
+            >check out the Guinness World Record (opens new tab)</a
+          >
+          for the longest name), I'd need to think a bit longer about how to
+          practically address them.
+        </p>
+        <p>
+          I learned that <code>&lt;input type="color"&gt;</code> is a thing.
+          I'll keep it in mind for when I get around to that color palette
+          generator feature (<a href="#nov1926"
+            >read the November 19, 2026 entry</a
+          >).
+        </p>
+        <p>
+          This is the last entry for introductory HTML as I continue to work
+          through the MDN curriculum. Next time I update this page, I'll be
+          introducing CSS!
+        </p>
+      </article>
 
-                <p>
-                    <label for="contact-name">Name (required)</label>
-                    <input type="text" id="contact-name" name="contact-name" required maxlength="100" />
-                </p>
+      <article id="dec0926" class="article">
+        <h2 class="article__header">
+          <time datetime="2026-12-09">December 09, 2026</time>
+        </h2>
+        <p>
+          Updated the file structure so that my placeholder project pages would
+          be inside their own directories. Renamed the pages themselves to
+          <code>index.html</code>. Updated the menu links (<em>and favicon!</em
+          >) to reflect these changes.
+        </p>
+        <p>
+          Added <code>id</code> attributes to the
+          <code>&lt;article&gt;</code> elements so I can link to specific
+          entries when I reference them.
+        </p>
+        <h3>More potential future features:</h3>
+        <p>
+          I experienced firsthand that adding <code>id</code>s manually to HTML
+          can be an error-prone process. I'm sure a solution exists already, but
+          maybe it'd be a neat exercise to try to solve programatically behind
+          the scenes.
+        </p>
+      </article>
 
-                <p>
-                    <label for="contact-email">Email address (required)</label>
-                    <input type="email" id="contact-email" name="contact-email" required maxlength="75" />
-                </p>
+      <article id="dec0726" class="article">
+        <h2 class="article__header">
+          <time datetime="2026-12-07">December 07, 2026</time>
+        </h2>
+        <p>
+          Wrapped all the dates in <code>&lt;time&gt;</code> tags and specified
+          a <code>datetime</code> attribute so that they'd be machine-readable.
+        </p>
+        <p>
+          Wrapped the list elements nested in the
+          <code>&lt;nav&gt;</code> component in <code>&lt;menu&gt;</code> tags
+          in place of <code>&lt;ul&gt;</code> tags because they're more
+          semantic. Though,
+          <a
+            href="https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/menu"
+            target="_blank"
+            >MDN does clarify (opens new tab)</a
+          >
+          that they're treated no differently by browsers or in the
+          accessibility tree (perhaps for the time being; maybe it'll become a
+          <em>best practice</em> sometime in the future).
+        </p>
+        <p>
+          Updated the titles for all the empty placeholder project pages since I
+          made the mistake of copy-pasting and neglected to make the changes
+          initially.
+        </p>
+      </article>
 
-                <p>
-                    <label for="contact-comments">Comments (required)</label>
-                    <textarea id="contact-comments" required minlength="12" maxlength="500"></textarea>
-                </p>
+      <article id="dec0526" class="article">
+        <h2 class="article__header">
+          <time datetime="2026-12-05">December 05, 2026</time>
+        </h2>
+        <p>
+          Updated external links so they'd open out to new tabs. Added a comment
+          in parenthesis to those links to make that behavior more apparent to
+          visitors.
+        </p>
+        <p>
+          Opted to add a <code>&lt;nav&gt;</code> component to the top of the
+          page. Those are placeholders for now, and I've wired them up to link
+          to (mostly) empty pages. Once I start working through some practice
+          projects, I'll update the content, of course. But for now, it'll be
+          there as something I can use to practice setting up internal links and
+          apply CSS to.
+        </p>
+      </article>
 
-                <p>
-                    <button type="submit">Submit form</button>
-                </p>
-            </form>
+      <article id="nov2526" class="article">
+        <h2 class="article__header">
+          <time datetime="2026-11-25">November 25, 2026</time>
+        </h2>
+        <p>
+          I wrapped all of these (blog-like?) entries in
+          <code>&lt;article&gt;</code> tags because I think they fall under the
+          intended use cases described in
+          <a
+            href="https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/article"
+            target="_blank"
+            title="&lt;article&gt; HTML article contents element"
+            >MDN's reference page (opens new tab)</a
+          >
+          for it.
+        </p>
+        <p>
+          I've also gone through and removed list elements from most of the
+          entries in favor of paragraph elements (except where a list is
+          appropriate).
+        </p>
+        <p>
+          Similarly, I've replaced the <code>&lt;aside&gt;</code> elements with
+          paragraph elements because the content was still directly related to
+          the main content of this page. I've temporarily added
+          <code>class="follow-up"</code> to those items so that when I do apply
+          CSS styling, I can style them to look more like comments I was making
+          after-the-fact. There's probably a better solution here for that
+          purpose, but I will address it another time.
+        </p>
+        <h3>More potential future features:</h3>
+        <ul>
+          <li>Sorting for these entries</li>
+          <li>CSS stylesheets applied during different times of the day</li>
+          <li>
+            <del
+              >And I might want to reconsider restructuring all these entries
+              from lists to something else...</del
+            >
+            I ended up doing this today after all!
+          </li>
+        </ul>
+      </article>
 
-        </main>
-        <footer>
-            <p>&copy; <time datetime="2026">2026</time> Tatyana Goltvyanitsa. All rights reserved.</p>
-        </footer>
-    </body>
+      <article id="nov2226" class="article">
+        <h2 class="article__header">
+          <time datetime="2026-11-22">November 22, 2026</time>
+        </h2>
+        <p>
+          Sent this page through the
+          <a href="https://validator.w3.org/" target="_blank"
+            >W3C Markup Validation Service (opens new tab)</a
+          >
+          and there were a few errors:
+        </p>
+        <ol>
+          <li>
+            I had my <code>&lt;h2&gt;</code> elements nested inside my lists,
+            but I've now moved them outside. After skimming over
+            <a
+              href="https://html.spec.whatwg.org/#the-hgroup-element"
+              target="_blank"
+              >4.3.7 The hgroup element (opens new tab)</a
+            >
+            in
+            <abbr title="Web Hypertext Application Technology Working Group"
+              >WHATWG</abbr
+            >'s HTML specs, I'm also under the impression that I shouldn't try
+            to make these into <code>&lt;hgroup&gt;</code> elements, either.
+            I'll consider tagging this whole series of entries as individual
+            <code>&lt;section&gt;</code>s of a larger
+            <code>&lt;article&gt;</code>...eventually (see
+            <a
+              href="https://html.spec.whatwg.org/#the-hgroup-element"
+              target="_blank"
+              >4.3.3 The section element (opens new tab)</a
+            >
+            in
+            <abbr title="Web Hypertext Application Technology Working Group"
+              >WHATWG</abbr
+            >'s HTML specs).
+            <ul>
+              <li class="follow-up">
+                Update: I ended up wapping these entries in
+                <code>&lt;article&gt;</code> tags a couple days later.
+                <a href="#nov2526">Read the November 25, 2026 entry</a> for
+                details.
+              </li>
+              <li class="follow-up">
+                December 16, 2026: Full disclosure — I had my
+                <code>&lt;ul&gt;</code> element as a child of this ordered list,
+                which threw a validation error, and when I didn't immediately
+                grasp the issue, relied on a visit to
+                <a
+                  href="https://stackoverflow.com/questions/39398330/nesting-a-ul-inside-an-ol"
+                  target="_blank"
+                  >StackOverview (opens new tab)</a
+                >
+                to help explain what the problem was. This unordered list is now
+                nested inside the <code>&lt;li&gt;</code> element of the parent
+                ordered list.
+              </li>
+            </ul>
+          </li>
+          <li>
+            Inside one of my <code>&lt;meta&gt;</code> elements, I had used the
+            <code>rel</code> attribute instead of the
+            <code>name</code> attribute for information about the author (me).
+            Same for the <code>&lt;meta&gt;</code> element to which I had added
+            the description.
+          </li>
+          <li>
+            In the
+            <a href="#nov1526"
+              >entry for <time datetime="2026-11-15">November 15, 2026</time></a
+            >, I had an <code>&lt;aside&gt;</code> element nested inside an
+            unordered list, so I've moved it out.
+          </li>
+        </ol>
+        <p>
+          Otherwise, there are a number of info-level callouts that trailing
+          slashes do nothing for void elements (primarily my
+          <code>&lt;meta&gt;</code> and <code>&lt;link&gt;</code> elements in
+          the <code>&lt;head&gt;</code>), though
+          <a
+            href="https://github.com/validator/validator/wiki/Markup-%C2%BB-Void-elements#trailing-slashes-directly-preceded-by-unquoted-attribute-values:~:text=%E2%9C%85%20I%20use%20a%20trailing%20slash%20because%20I%20like%20how%20it%20looks."
+            target="blank"
+            >liking the way they look (opens new tab)</a
+          >
+          seems to be a valid enough reason to have them there!
+        </p>
+      </article>
+
+      <article id="nov1926" class="article">
+        <h2 class="article__header">
+          <time datetime="2026-11-19">November 19, 2026</time>
+        </h2>
+        <h3>Future features and mini-projects to add as I go along:</h3>
+        <ul>
+          <li>Color palette generator</li>
+          <li>Various CSS stylesheets visitors can choose from</li>
+          <li>
+            Exercise: Step through and evaluate against
+            <a href="https://www.w3.org/TR/WCAG21/" target="_blank"
+              >WCAG 2.1 criteria (opens new tab)</a
+            >
+            <ul>
+              <li class="follow-up">
+                Update: Completed!
+                <a href="#nov2226"
+                  >Read the
+                  <time datetime="2026-11-22">November 22, 2026</time> entry</a
+                >
+                for details.
+              </li>
+            </ul>
+          </li>
+        </ul>
+      </article>
+
+      <article id="nov1626" class="article">
+        <h2 class="article__header">
+          <time datetime="2026-11-16">November 16, 2026</time>
+        </h2>
+        <p>Added a link to the <code>&lt;head&gt;</code> for the favicon.</p>
+      </article>
+
+      <article id="nov1526" class="article">
+        <h2 class="article__header">
+          <time datetime="2026-11-15">November 15, 2026</time>
+        </h2>
+        <p>
+          I created a GitHub account,
+          <del>though I likely won't be committing all this today</del>. The
+          primary intent is to get this website up on GitHub Pages for now. And
+          I suppose I'd finally get meaningfully familiar with how to commit my
+          code and all that.
+        </p>
+        <p class="follow-up">
+          Update: OK, I got ahead of myself and did this anyway, but the webpage
+          isn't showing up like I'd expect it to. I'll dedicate time to that
+          tomorrow.
+        </p>
+        <p class="follow-up">
+          Update: OK, I couldn't help myself. Fixed the issue and we're calling
+          it good for tonight.
+        </p>
+      </article>
+
+      <article id="nov1426" class="article">
+        <h2 class="article__header">
+          <time datetime="2026-11-14">November 14, 2026</time>
+        </h2>
+        <p>
+          I'm starting here with Mozilla's
+          <a
+            href="https://developer.mozilla.org/en-US/curriculum/about-curriculum/"
+            target="_blank"
+            >MDN front-end development curriculum (opens new tab)</a
+          >.
+        </p>
+        <p>
+          Today, I created this HTML homepage in Visual Studio Code from memory
+          to see how well I could recall the essential components of a basic
+          webpage. For the most part, I did alright. But I did forget to add the
+          <code>&lt;meta name="viewport" content="width=device-width"&gt;</code>
+          bit. It's there now!
+        </p>
+        <p class="follow-up">
+          To be fair, I've been practicing throughout the week elsewhere.
+        </p>
+        <!-- At the time I added this entry, I didn't recall how to add nested list elements. A quick search the following day reminded me that I'd need to add *another* <ul> element inside my existing <ul> element. -->
+        <p>
+          I'm using this webpage like a journal. Once I get into forms and
+          JavaScript, I'll add some functionality to allow me to submit entries
+          directly from the page itself.
+        </p>
+        <p class="follow-up">
+          Update, <time datetime="2026-11-23">November 23, 2026</time>:
+          Actually, that last one might be a bad idea!
+        </p>
+      </article>
+
+      <!-- I should consider whether the content below should be an aside -->
+
+      <h2>An informal list of resources and references:</h2>
+      <ol>
+        <li>
+          <a
+            href="https://developer.mozilla.org/en-US/curriculum/"
+            target="_blank"
+            >MDN front-end development curriculum (opens new tab)</a
+          >
+        </li>
+        <li>
+          <a href="https://www.w3.org/TR/WCAG21/" target="_blank"
+            >WCAG 2.1 criteria (opens new tab)</a
+          >
+        </li>
+        <li>
+          <a href="https://validator.w3.org/" target="_blank"
+            >W3C Markup Validation Service (opens new tab)</a
+          >
+        </li>
+        <li>
+          <a href="https://oklch.com/" target="_blank"
+            >OKLCH Color Picker & Converter (opens new tab)</a
+          >
+        </li>
+      </ol>
+
+      <!-- Non-functional form (for the time being). This mainly serves as a prop for HTML and CSS practice. -->
+
+      <form class="form">
+        <h2 class="form__header">Get in touch:</h2>
+
+        <p>
+          Full disclosure — this form is not currently functional.
+          <a href="#dec1626">See the December 16, 2026 entry</a> for context.
+        </p>
+
+        <p>
+          <label for="contact-name" class="form__label">Name (required)</label>
+          <input
+            type="text"
+            id="contact-name"
+            name="contact-name"
+            required
+            maxlength="100"
+            class="form__input"
+          />
+        </p>
+
+        <p>
+          <label for="contact-email" class="form__label"
+            >Email address (required)</label
+          >
+          <input
+            type="email"
+            id="contact-email"
+            name="contact-email"
+            required
+            maxlength="75"
+            class="form__input"
+          />
+        </p>
+
+        <p>
+          <label for="contact-comments" class="form__label"
+            >Comments (required)</label
+          >
+          <textarea
+            id="contact-comments"
+            required
+            minlength="12"
+            maxlength="500"
+            class="form__input"
+          ></textarea>
+        </p>
+
+        <p>
+          <button type="submit" class="form__button">Submit form</button>
+        </p>
+      </form>
+    </main>
+
+    <footer class="footer">
+      <p>
+        &copy; <time datetime="2026">2026</time> Tatyana Goltvyanitsa. All
+        rights reserved.
+      </p>
+    </footer>
+  </body>
 </html>
